@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <style>
+        :root { --background: #000; --text: #dad8d8; }
+        body.light { --background: #fff; --text: #222; }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: system-ui, sans-serif;
+            text-align: center;
+        }
+        #clock, #stopwatch {
+            font-size: clamp(2.5rem, 12vw, 6rem);
+            font-variant-numeric: tabular-nums;
+        }
+        button, select { font-size: 1rem; padding: 8px 14px; }
+    </style>
+</head>
+<body>
+    <button id="theme">Toggle theme</button>
+
+    <h1>Digital Clock</h1>
+    <select id="timezone" aria-label="Time zone">
+        <option value="America/Sao_Paulo">Brazil (Brasília)</option>
+        <option value="America/New_York">United States (New York)</option>
+        <option value="Europe/Paris">Europe (Paris)</option>
+    </select>
+    <div id="clock"></div>
+
+    <h2>Stopwatch</h2>
+    <div id="stopwatch">00:00.0</div>
+    <button id="start">Start</button>
+    <button id="reset">Reset</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
